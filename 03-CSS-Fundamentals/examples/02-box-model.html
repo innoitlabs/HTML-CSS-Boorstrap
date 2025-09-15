@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model - Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+        
+        .box-model-demo {
+            background-color: #fff;
+            border: 2px solid #333;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: #3498db;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin: 1rem;
+        }
+        
+        /* Different margin examples */
+        .margin-small { margin: 10px; }
+        .margin-medium { margin: 20px; }
+        .margin-large { margin: 40px; }
+        .margin-asymmetric { margin: 10px 30px 20px 5px; } /* top right bottom left */
+        
+        /* Different padding examples */
+        .padding-small { padding: 10px; }
+        .padding-medium { padding: 20px; }
+        .padding-large { padding: 40px; }
+        .padding-asymmetric { padding: 10px 30px 20px 5px; }
+        
+        /* Different border examples */
+        .border-solid { border: 3px solid #e74c3c; }
+        .border-dashed { border: 3px dashed #f39c12; }
+        .border-dotted { border: 3px dotted #27ae60; }
+        .border-double { border: 6px double #9b59b6; }
+        
+        /* Box-sizing examples */
+        .box-sizing-content {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid #333;
+        }
+        
+        .box-sizing-border {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid #333;
+        }
+        
+        .comparison {
+            display: flex;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .comparison-item {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .comparison-item h3 {
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        
+        .visual-guide {
+            background-color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 4px;
+            margin: 1rem 0;
+            font-family: monospace;
+        }
+        
+        .visual-guide h4 {
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Box Model Examples</h1>
+        
+        <div class="box-model-demo">
+            <h2>Understanding the Box Model</h2>
+            <p>The CSS box model describes how elements are rendered on a webpage. Every element is a rectangular box with four areas:</p>
+            
+            <div class="visual-guide">
+                <h4>Box Model Structure:</h4>
+                <pre>
+┌─────────────────────────────────┐ ← Margin (transparent)
+│ ┌─────────────────────────────┐ │ ← Border
+│ │ ┌─────────────────────────┐ │ │ ← Padding
+│ │ │                         │ │ │
+│ │ │        Content          │ │ │
+│ │ │                         │ │ │
+│ │ └─────────────────────────┘ │ │
+│ └─────────────────────────────┘ │
+└─────────────────────────────────┘
+                </pre>
+            </div>
+        </div>
+        
+        <div class="box-model-demo">
+            <h2>Margin Examples</h2>
+            <p>Margin creates space outside the element's border.</p>
+            
+            <div class="box margin-small">Small Margin (10px)</div>
+            <div class="box margin-medium">Medium Margin (20px)</div>
+            <div class="box margin-large">Large Margin (40px)</div>
+            <div class="box margin-asymmetric">Asymmetric Margin</div>
+        </div>
+        
+        <div class="box-model-demo">
+            <h2>Padding Examples</h2>
+            <p>Padding creates space inside the element's border.</p>
+            
+            <div class="box padding-small">Small Padding</div>
+            <div class="box padding-medium">Medium Padding</div>
+            <div class="box padding-large">Large Padding</div>
+            <div class="box padding-asymmetric">Asymmetric Padding</div>
+        </div>
+        
+        <div class="box-model-demo">
+            <h2>Border Examples</h2>
+            <p>Borders create a line around the element's padding and content.</p>
+            
+            <div class="box border-solid">Solid Border</div>
+            <div class="box border-dashed">Dashed Border</div>
+            <div class="box border-dotted">Dotted Border</div>
+            <div class="box border-double">Double Border</div>
+        </div>
+        
+        <div class="box-model-demo">
+            <h2>Box-Sizing Property</h2>
+            <p>The box-sizing property controls how width and height are calculated.</p>
+            
+            <div class="comparison">
+                <div class="comparison-item">
+                    <h3>content-box (default)</h3>
+                    <p>Width = content only</p>
+                    <div class="box-sizing-content">Content Box</div>
+                    <small>Total width: 200px + 40px padding + 10px border = 250px</small>
+                </div>
+                
+                <div class="comparison-item">
+                    <h3>border-box</h3>
+                    <p>Width = content + padding + border</p>
+                    <div class="box-sizing-border">Border Box</div>
+                    <small>Total width: exactly 200px (includes padding and border)</small>
+                </div>
+            </div>
+        </div>
+        
+        <div class="box-model-demo">
+            <h2>Practical Example: Card Layout</h2>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <div style="
+                    background: white;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                    padding: 1.5rem;
+                    margin: 0.5rem;
+                    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                    width: 250px;
+                ">
+                    <h3>Card Title</h3>
+                    <p>This is a card with proper spacing using the box model principles.</p>
+                    <button style="
+                        background: #3498db;
+                        color: white;
+                        border: none;
+                        padding: 0.5rem 1rem;
+                        border-radius: 4px;
+                        margin-top: 1rem;
+                    ">Learn More</button>
+                </div>
+                
+                <div style="
+                    background: white;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                    padding: 1.5rem;
+                    margin: 0.5rem;
+                    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                    width: 250px;
+                ">
+                    <h3>Another Card</h3>
+                    <p>Notice how consistent spacing creates a professional look.</p>
+                    <button style="
+                        background: #e74c3c;
+                        color: white;
+                        border: none;
+                        padding: 0.5rem 1rem;
+                        border-radius: 4px;
+                        margin-top: 1rem;
+                    ">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

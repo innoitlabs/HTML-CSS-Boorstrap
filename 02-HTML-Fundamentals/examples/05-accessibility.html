@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML accessibility best practices and examples">
+    <title>HTML Accessibility Examples</title>
+</head>
+<body>
+    <h1>HTML Accessibility Best Practices</h1>
+    
+    <!-- Skip navigation link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Proper heading hierarchy -->
+    <header role="banner">
+        <h1>Website Title</h1>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home" aria-current="page">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="main-content" role="main">
+        <section aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Welcome to Our Accessible Website</h2>
+            <p>This page demonstrates various accessibility features and best practices.</p>
+        </section>
+        
+        <!-- Images with proper alt text -->
+        <section aria-labelledby="images-heading">
+            <h2 id="images-heading">Images and Alt Text</h2>
+            
+            <h3>Decorative Image</h3>
+            <img src="https://via.placeholder.com/200x100" alt="" role="presentation">
+            <p><em>Note: Decorative images should have empty alt attributes</em></p>
+            
+            <h3>Informative Image</h3>
+            <img src="https://via.placeholder.com/200x100" alt="A beautiful sunset over the ocean with orange and pink colors">
+            <p><em>Note: Informative images need descriptive alt text</em></p>
+            
+            <h3>Complex Image (Chart/Diagram)</h3>
+            <img src="https://via.placeholder.com/300x200" alt="Sales chart showing Q1-Q4 revenue growth from $100K to $500K">
+            <p><em>Note: Complex images need detailed descriptions</em></p>
+        </section>
+        
+        <!-- Forms with proper labels and ARIA -->
+        <section aria-labelledby="forms-heading">
+            <h2 id="forms-heading">Accessible Forms</h2>
+            
+            <form>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    
+                    <div>
+                        <label for="name">Full Name <span aria-label="required">*</span></label>
+                        <input type="text" id="name" name="name" required aria-describedby="name-help">
+                        <div id="name-help">Enter your first and last name</div>
+                    </div>
+                    
+                    <div>
+                        <label for="email">Email Address <span aria-label="required">*</span></label>
+                        <input type="email" id="email" name="email" required aria-describedby="email-help">
+                        <div id="email-help">We'll never share your email</div>
+                    </div>
+                    
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" aria-describedby="phone-format">
+                        <div id="phone-format">Format: (555) 123-4567</div>
+                    </div>
+                    
+                    <div>
+                        <fieldset>
+                            <legend>Preferred Contact Method</legend>
+                            <input type="radio" id="contact-email" name="contact-method" value="email">
+                            <label for="contact-email">Email</label>
+                            
+                            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+                            <label for="contact-phone">Phone</label>
+                            
+                            <input type="radio" id="contact-text" name="contact-method" value="text">
+                            <label for="contact-text">Text Message</label>
+                        </fieldset>
+                    </div>
+                    
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" aria-describedby="message-help"></textarea>
+                        <div id="message-help">Maximum 500 characters</div>
+                    </div>
+                    
+                    <div>
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter</label>
+                    </div>
+                    
+                    <button type="submit">Send Message</button>
+                </fieldset>
+            </form>
+        </section>
+        
+        <!-- Data tables with proper headers -->
+        <section aria-labelledby="tables-heading">
+            <h2 id="tables-heading">Accessible Tables</h2>
+            
+            <table>
+                <caption>Monthly Sales Report</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Month</th>
+                        <th scope="col">Sales</th>
+                        <th scope="col">Growth</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">January</th>
+                        <td>$10,000</td>
+                        <td>+5%</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">February</th>
+                        <td>$12,000</td>
+                        <td>+20%</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">March</th>
+                        <td>$15,000</td>
+                        <td>+25%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- Interactive elements with ARIA -->
+        <section aria-labelledby="interactive-heading">
+            <h2 id="interactive-heading">Interactive Elements</h2>
+            
+            <!-- Accordion example -->
+            <div class="accordion">
+                <h3>
+                    <button aria-expanded="false" aria-controls="content1" id="toggle1">
+                        What is accessibility?
+                    </button>
+                </h3>
+                <div id="content1" aria-labelledby="toggle1" hidden>
+                    <p>Accessibility is the practice of making websites usable by people with disabilities. This includes visual, auditory, physical, speech, cognitive, and neurological disabilities.</p>
+                </div>
+                
+                <h3>
+                    <button aria-expanded="false" aria-controls="content2" id="toggle2">
+                        Why is accessibility important?
+                    </button>
+                </h3>
+                <div id="content2" aria-labelledby="toggle2" hidden>
+                    <p>Accessibility ensures that everyone can use your website, regardless of their abilities. It's also a legal requirement in many jurisdictions and improves SEO.</p>
+                </div>
+            </div>
+            
+            <!-- Progress indicator -->
+            <div>
+                <h3>Progress Indicator</h3>
+                <label for="progress">Download Progress</label>
+                <progress id="progress" value="65" max="100" aria-label="Download progress: 65%">65%</progress>
+            </div>
+            
+            <!-- Status messages -->
+            <div role="status" aria-live="polite" id="status-message">
+                <!-- Status messages will appear here -->
+            </div>
+            
+            <button onclick="updateStatus()">Update Status</button>
+        </section>
+        
+        <!-- Landmarks and regions -->
+        <section aria-labelledby="landmarks-heading">
+            <h2 id="landmarks-heading">ARIA Landmarks</h2>
+            <p>This section demonstrates proper use of ARIA landmarks and regions.</p>
+            
+            <div role="region" aria-labelledby="region-heading">
+                <h3 id="region-heading">Custom Region</h3>
+                <p>This is a custom region with proper labeling.</p>
+            </div>
+        </section>
+    </main>
+    
+    <aside role="complementary" aria-labelledby="sidebar-heading">
+        <h2 id="sidebar-heading">Additional Resources</h2>
+        <ul>
+            <li><a href="https://www.w3.org/WAI/WCAG21/quickref/">WCAG Quick Reference</a></li>
+            <li><a href="https://webaim.org/">WebAIM Resources</a></li>
+            <li><a href="https://www.accessibility-developer-guide.com/">Accessibility Developer Guide</a></li>
+        </ul>
+    </aside>
+    
+    <footer role="contentinfo">
+        <p>&copy; 2024 Accessible Website. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#accessibility">Accessibility Statement</a></li>
+            </ul>
+        </nav>
+    </footer>
+    
+    <script>
+        // Simple accordion functionality
+        document.querySelectorAll('.accordion button').forEach(button => {
+            button.addEventListener('click', function() {
+                const content = document.getElementById(this.getAttribute('aria-controls'));
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                
+                this.setAttribute('aria-expanded', !isExpanded);
+                content.hidden = isExpanded;
+            });
+        });
+        
+        // Status message update
+        function updateStatus() {
+            const statusDiv = document.getElementById('status-message');
+            statusDiv.textContent = 'Status updated at ' + new Date().toLocaleTimeString();
+        }
+    </script>
+    
+    <style>
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: #000;
+            color: #fff;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 1000;
+        }
+        
+        .skip-link:focus {
+            top: 6px;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1rem 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+        
+        .accordion button {
+            background: none;
+            border: none;
+            font-size: 1.1em;
+            cursor: pointer;
+            text-align: left;
+            width: 100%;
+            padding: 0.5rem 0;
+        }
+        
+        .accordion button:hover {
+            text-decoration: underline;
+        }
+        
+        .accordion div[hidden] {
+            display: none;
+        }
+    </style>
+</body>
+</html>

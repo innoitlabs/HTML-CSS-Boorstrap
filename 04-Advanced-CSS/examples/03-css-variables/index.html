@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Custom Properties (Variables) Examples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Custom Properties (Variables) Examples</h1>
+        
+        <!-- Theme Controls -->
+        <div class="theme-controls">
+            <h3>Theme Controls</h3>
+            <div class="theme-buttons">
+                <button class="theme-btn" data-theme="light">Light Theme</button>
+                <button class="theme-btn" data-theme="dark">Dark Theme</button>
+                <button class="theme-btn" data-theme="high-contrast">High Contrast</button>
+            </div>
+        </div>
+
+        <!-- Example 1: Basic Variables -->
+        <section class="example">
+            <h2>1. Basic Custom Properties</h2>
+            <div class="basic-variables">
+                <div class="variable-box primary">Primary Color</div>
+                <div class="variable-box secondary">Secondary Color</div>
+                <div class="variable-box accent">Accent Color</div>
+            </div>
+        </section>
+
+        <!-- Example 2: Component Variants -->
+        <section class="example">
+            <h2>2. Component Variants with Variables</h2>
+            <div class="button-examples">
+                <button class="btn btn--primary">Primary Button</button>
+                <button class="btn btn--secondary">Secondary Button</button>
+                <button class="btn btn--success">Success Button</button>
+                <button class="btn btn--danger">Danger Button</button>
+                <button class="btn btn--large">Large Button</button>
+                <button class="btn btn--small">Small Button</button>
+            </div>
+        </section>
+
+        <!-- Example 3: Responsive Variables -->
+        <section class="example">
+            <h2>3. Responsive Variables</h2>
+            <div class="responsive-grid">
+                <div class="responsive-item">
+                    <h4>Item 1</h4>
+                    <p>This grid uses responsive variables for spacing and typography.</p>
+                </div>
+                <div class="responsive-item">
+                    <h4>Item 2</h4>
+                    <p>Variables change based on screen size without media queries in components.</p>
+                </div>
+                <div class="responsive-item">
+                    <h4>Item 3</h4>
+                    <p>All spacing and sizing is controlled by CSS custom properties.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 4: Dynamic Theming -->
+        <section class="example">
+            <h2>4. Dynamic Theming</h2>
+            <div class="themed-cards">
+                <div class="themed-card">
+                    <h4>Card 1</h4>
+                    <p>This card uses theme variables that change with the selected theme.</p>
+                    <button class="btn btn--primary">Action</button>
+                </div>
+                <div class="themed-card">
+                    <h4>Card 2</h4>
+                    <p>All colors, spacing, and effects are controlled by CSS variables.</p>
+                    <button class="btn btn--secondary">Action</button>
+                </div>
+                <div class="themed-card">
+                    <h4>Card 3</h4>
+                    <p>Switch themes to see how everything updates automatically.</p>
+                    <button class="btn btn--accent">Action</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 5: Mathematical Operations -->
+        <section class="example">
+            <h2>5. Mathematical Operations with Variables</h2>
+            <div class="typography-scale">
+                <h1 class="scale-h1">Heading 1</h1>
+                <h2 class="scale-h2">Heading 2</h2>
+                <h3 class="scale-h3">Heading 3</h3>
+                <h4 class="scale-h4">Heading 4</h4>
+                <p class="scale-body">Body text using the base font size.</p>
+                <p class="scale-small">Small text using a smaller scale.</p>
+            </div>
+        </section>
+
+        <!-- Example 6: Complex Values -->
+        <section class="example">
+            <h2>6. Complex Values (Gradients, Shadows, Transitions)</h2>
+            <div class="complex-values">
+                <div class="gradient-box">Gradient Background</div>
+                <div class="shadow-box">Box Shadow</div>
+                <div class="transition-box">Smooth Transitions</div>
+            </div>
+        </section>
+
+        <!-- Example 7: JavaScript Integration -->
+        <section class="example">
+            <h2>7. JavaScript Integration</h2>
+            <div class="js-controls">
+                <div class="control-group">
+                    <label for="primary-hue">Primary Color Hue:</label>
+                    <input type="range" id="primary-hue" min="0" max="360" value="210">
+                    <span id="primary-hue-value">210°</span>
+                </div>
+                <div class="control-group">
+                    <label for="spacing">Spacing Scale:</label>
+                    <input type="range" id="spacing" min="8" max="32" value="16">
+                    <span id="spacing-value">16px</span>
+                </div>
+                <div class="control-group">
+                    <label for="border-radius">Border Radius:</label>
+                    <input type="range" id="border-radius" min="0" max="20" value="4">
+                    <span id="border-radius-value">4px</span>
+                </div>
+            </div>
+            <div class="js-demo">
+                <div class="demo-box">Dynamic Demo Box</div>
+                <button class="btn btn--primary">Dynamic Button</button>
+            </div>
+        </section>
+
+        <!-- Example 8: Fallback Values -->
+        <section class="example">
+            <h2>8. Fallback Values</h2>
+            <div class="fallback-demo">
+                <div class="fallback-box">
+                    <p>This box uses fallback values for properties that might not be defined.</p>
+                    <p>If a custom property is missing, it falls back to the default value.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

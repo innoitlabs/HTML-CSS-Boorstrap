@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2: Bootstrap Components</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .exercise-section {
+            background-color: #f8f9fa;
+            border: 2px solid #dee2e6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .demo-area {
+            background-color: #e9ecef;
+            border: 1px dashed #6c757d;
+            padding: 15px;
+            margin: 10px 0;
+            min-height: 100px;
+        }
+        .todo-comment {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 3px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">Exercise 2: Bootstrap Components</h1>
+        
+        <div class="alert alert-info">
+            <h4>Instructions</h4>
+            <p>Complete the following exercises by adding the appropriate Bootstrap component classes and structure. Each exercise focuses on a different Bootstrap component.</p>
+        </div>
+
+        <!-- Exercise 2.1: Buttons -->
+        <div class="exercise-section">
+            <h3>Exercise 2.1: Button Variants</h3>
+            <p><strong>Task:</strong> Create buttons with different Bootstrap variants and sizes.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Primary button (large size)</li>
+                <li>Secondary button (default size)</li>
+                <li>Success button (small size)</li>
+                <li>Danger outline button</li>
+                <li>Warning button (disabled state)</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your buttons here -->
+                <button type="button" class="btn btn-primary btn-lg me-2">Primary Large</button>
+                <button type="button" class="btn btn-secondary me-2">Secondary</button>
+                <button type="button" class="btn btn-success btn-sm me-2">Success Small</button>
+                <button type="button" class="btn btn-outline-danger me-2">Danger Outline</button>
+                <button type="button" class="btn btn-warning" disabled>Warning Disabled</button>
+            </div>
+        </div>
+
+        <!-- Exercise 2.2: Cards -->
+        <div class="exercise-section">
+            <h3>Exercise 2.2: Card Components</h3>
+            <p><strong>Task:</strong> Create a responsive card layout with different card types.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>3 cards in a row on medium screens and above</li>
+                <li>Cards stack on mobile</li>
+                <li>First card: Basic card with title, text, and button</li>
+                <li>Second card: Card with header</li>
+                <li>Third card: Card with footer</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your card layout here -->
+                <div class="row">
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Basic Card</h5>
+                                <p class="card-text">This is a basic card with some example text.</p>
+                                <a href="#" class="btn btn-primary">Go somewhere</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-header">
+                                Featured
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card with Header</h5>
+                                <p class="card-text">This card has a header section.</p>
+                                <a href="#" class="btn btn-success">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Card with Footer</h5>
+                                <p class="card-text">This card has a footer section.</p>
+                            </div>
+                            <div class="card-footer text-muted">
+                                2 days ago
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 2.3: Forms -->
+        <div class="exercise-section">
+            <h3>Exercise 2.3: Form Components</h3>
+            <p><strong>Task:</strong> Create a complete contact form with various input types.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Email input with label and help text</li>
+                <li>Password input</li>
+                <li>Select dropdown with options</li>
+                <li>Textarea for message</li>
+                <li>Checkbox for terms agreement</li>
+                <li>Radio buttons for contact preference</li>
+                <li>Submit button</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your form here -->
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <select class="form-select" id="subject">
+                            <option selected>Choose a subject...</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="sales">Sales Question</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="3"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="terms">
+                            <label class="form-check-label" for="terms">
+                                I agree to the terms and conditions
+                            </label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Preferred Contact Method</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="contactMethod" id="emailRadio" value="email">
+                            <label class="form-check-label" for="emailRadio">
+                                Email
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="contactMethod" id="phoneRadio" value="phone">
+                            <label class="form-check-label" for="phoneRadio">
+                                Phone
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Exercise 2.4: Navigation -->
+        <div class="exercise-section">
+            <h3>Exercise 2.4: Navigation Bar</h3>
+            <p><strong>Task:</strong> Create a responsive navigation bar.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Brand/logo on the left</li>
+                <li>Navigation links: Home, About, Services, Contact</li>
+                <li>Collapsible on mobile devices</li>
+                <li>Dark theme</li>
+                <li>Active state on "Home" link</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your navigation bar here -->
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">MyWebsite</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Exercise 2.5: Alerts -->
+        <div class="exercise-section">
+            <h3>Exercise 2.5: Alert Components</h3>
+            <p><strong>Task:</strong> Create different types of alert messages.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Success alert with heading</li>
+                <li>Warning alert with dismissible button</li>
+                <li>Info alert with link</li>
+                <li>Danger alert</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your alerts here -->
+                <div class="alert alert-success" role="alert">
+                    <h4 class="alert-heading">Well done!</h4>
+                    <p>You successfully completed the form submission.</p>
+                </div>
+                
+                <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                    <strong>Warning!</strong> Please check your input before submitting.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+                
+                <div class="alert alert-info" role="alert">
+                    <strong>Info:</strong> For more information, visit our <a href="#" class="alert-link">help center</a>.
+                </div>
+                
+                <div class="alert alert-danger" role="alert">
+                    <strong>Error!</strong> There was a problem processing your request.
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 2.6: Badges and Progress -->
+        <div class="exercise-section">
+            <h3>Exercise 2.6: Badges and Progress Bars</h3>
+            <p><strong>Task:</strong> Create badges and progress bars for a dashboard-like interface.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Heading with badge</li>
+                <li>Button with notification badge</li>
+                <li>Progress bar showing 75% completion</li>
+                <li>Multi-colored progress bar</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your badges and progress bars here -->
+                <h3>Dashboard <span class="badge bg-secondary">New</span></h3>
+                
+                <button type="button" class="btn btn-primary mb-3">
+                    Messages <span class="badge bg-secondary">5</span>
+                </button>
+                
+                <div class="mb-3">
+                    <label class="form-label">Project Progress</label>
+                    <div class="progress">
+                        <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">75%</div>
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Task Distribution</label>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">Completed</div>
+                        <div class="progress-bar bg-warning" role="progressbar" style="width: 30%" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">In Progress</div>
+                        <div class="progress-bar bg-danger" role="progressbar" style="width: 30%" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">Pending</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 2.7: Modal -->
+        <div class="exercise-section">
+            <h3>Exercise 2.7: Modal Dialog</h3>
+            <p><strong>Task:</strong> Create a modal dialog with trigger button.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Button to trigger modal</li>
+                <li>Modal with header, body, and footer</li>
+                <li>Close button in header</li>
+                <li>Cancel and Confirm buttons in footer</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your modal here -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Open Modal
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title">Confirm Action</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>Are you sure you want to perform this action? This cannot be undone.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                <button type="button" class="btn btn-primary">Confirm</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testing Instructions -->
+        <div class="alert alert-warning">
+            <h4>Testing Your Components</h4>
+            <p>To test your components:</p>
+            <ol>
+                <li>Check that all buttons have proper styling and hover effects</li>
+                <li>Verify that cards are responsive and stack properly on mobile</li>
+                <li>Test form validation and input styling</li>
+                <li>Ensure navigation collapses on mobile devices</li>
+                <li>Test alert dismiss functionality</li>
+                <li>Verify modal opens and closes properly</li>
+            </ol>
+        </div>
+
+        <!-- Solution Check -->
+        <div class="alert alert-success">
+            <h4>Solution Check</h4>
+            <p>Your components should have:</p>
+            <ul>
+                <li>Proper Bootstrap classes applied</li>
+                <li>Responsive behavior on different screen sizes</li>
+                <li>Accessible markup with proper labels and roles</li>
+                <li>Consistent styling with Bootstrap theme</li>
+                <li>Interactive elements working properly</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

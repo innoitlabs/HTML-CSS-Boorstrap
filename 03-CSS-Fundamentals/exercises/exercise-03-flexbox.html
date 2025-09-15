@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3: CSS Flexbox</title>
+    <style>
+        /* 
+        EXERCISE 3: CSS FLEXBOX
+        
+        Instructions:
+        1. Complete the CSS rules below to create flexible layouts
+        2. Each task focuses on different flexbox properties
+        3. Test your changes by opening this file in a browser
+        
+        Remember: Flexbox has container properties and item properties
+        */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .section {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        /* 
+        TASK 1: Create a basic flexbox container
+        - Use flexbox display
+        - Add 20px gap between items
+        - Center items vertically
+        */
+        .flex-basic {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 2: Style flex items
+        - Set background color to #3498db
+        - Set text color to white
+        - Add 20px padding
+        - Center align text
+        - Add 10px border radius
+        - Set minimum height to 80px
+        */
+        .flex-item {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 3: Create a navigation bar
+        - Use flexbox display
+        - Justify content to space between
+        - Align items to center
+        - Add 20px padding
+        - Set background color to #2c3e50
+        */
+        .navbar {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 4: Style the logo
+        - Set text color to white
+        - Set font size to 1.5rem
+        - Set font weight to bold
+        */
+        .logo {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 5: Style the navigation menu
+        - Use flexbox display
+        - Add 20px gap between items
+        - Remove list style
+        */
+        .nav-menu {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 6: Style navigation links
+        - Set text color to white
+        - Remove text decoration
+        - Add 10px padding
+        - Add 5px border radius
+        - Add hover effect with background color #34495e
+        */
+        .nav-link {
+            /* Your code here */
+        }
+        
+        .nav-link:hover {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 7: Create a card grid
+        - Use flexbox display
+        - Allow items to wrap
+        - Add 20px gap
+        - Justify content to space evenly
+        */
+        .card-grid {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 8: Style individual cards
+        - Set flex basis to 300px
+        - Allow items to grow and shrink
+        - Set background color to white
+        - Add 20px padding
+        - Add 1px solid border with color #ddd
+        - Add 8px border radius
+        - Add subtle box shadow
+        */
+        .card {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 9: Create a media object layout
+        - Use flexbox display
+        - Add 20px gap
+        - Align items to flex start
+        */
+        .media-object {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 10: Style the media image
+        - Set width to 80px
+        - Set height to 80px
+        - Add 50% border radius for circle
+        - Set object fit to cover
+        */
+        .media-image {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 11: Style the media content
+        - Allow content to grow and fill remaining space
+        - Add 10px left padding
+        */
+        .media-content {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 12: Create a centered content layout
+        - Use flexbox display
+        - Justify content to center
+        - Align items to center
+        - Set minimum height to 200px
+        - Set background to linear gradient
+        - Set text color to white
+        - Center align text
+        */
+        .centered-content {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 13: Create a footer layout
+        - Use flexbox display
+        - Justify content to space between
+        - Align items to center
+        - Add 20px padding
+        - Set background color to #34495e
+        - Set text color to white
+        - Set margin top to 40px
+        */
+        .footer {
+            /* Your code here */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Flexbox Exercise</h1>
+        
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="logo">MyWebsite</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Basic Flexbox -->
+        <div class="section">
+            <h2>Basic Flexbox Layout</h2>
+            <div class="flex-basic">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+        
+        <!-- Card Grid -->
+        <div class="section">
+            <h2>Responsive Card Grid</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Card 1</h3>
+                    <p>This card uses flexbox to create a responsive grid layout. It will adapt to different screen sizes.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 2</h3>
+                    <p>Each card has equal width and will wrap to new lines when the screen is too narrow.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 3</h3>
+                    <p>Flexbox makes it easy to create flexible layouts without complex calculations.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 4</h3>
+                    <p>Notice how the cards automatically adjust their size and position.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Media Object -->
+        <div class="section">
+            <h2>Media Object Pattern</h2>
+            <div class="media-object">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDAiIGN5PSI0MCIgcj0iNDAiIGZpbGw9IiM0Mjk5RkYiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KPHBhdGggZD0iTTEyIDEyQzE0LjIwOTEgMTIgMTYgMTAuMjA5MSAxNiA4QzE2IDUuNzkwODYgMTQuMjA5MSA0IDEyIDRDOS43OTA4NiA0IDggNS43OTA4NiA4IDhDOCAxMC4yMDkxIDkuNzkwODYgMTIgMTIgMTJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTIgMTRDOC42ODYyOSAxNCA2IDE2LjY4NjMgNiAyMEgxOEMxOCAxNi42ODYzIDE1LjMxMzcgMTQgMTIgMTRaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4KPC9zdmc+" alt="Avatar" class="media-image">
+                <div class="media-content">
+                    <h3>John Doe</h3>
+                    <p>This is a common pattern for displaying user information with an avatar and content side by side. The flexbox layout ensures proper alignment and spacing.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Centered Content -->
+        <div class="section">
+            <h2>Centered Content</h2>
+            <div class="centered-content">
+                <div>
+                    <h3>Perfect Centering</h3>
+                    <p>This content is perfectly centered both horizontally and vertically using flexbox!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">MyWebsite</div>
+            <p>&copy; 2024 MyWebsite. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- 
+    EXPECTED RESULT:
+    When you complete all the CSS rules correctly, you should see:
+    - A navigation bar with logo on left and menu on right
+    - Basic flexbox items with proper spacing
+    - A responsive card grid that wraps on smaller screens
+    - A media object with avatar and content side by side
+    - Perfectly centered content in a gradient background
+    - A footer with content spread across the width
+    - All layouts should be responsive and flexible
+    -->
+</body>
+</html>

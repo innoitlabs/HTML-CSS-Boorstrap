@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations and Transitions - Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+        }
+        
+        /* Transition Examples */
+        .transition-demo {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .transition-box {
+            width: 150px;
+            height: 150px;
+            background: #e74c3c;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .transition-box:hover {
+            background: #c0392b;
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        /* Different transition properties */
+        .transition-color {
+            transition: background-color 0.5s ease;
+        }
+        
+        .transition-transform {
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .transition-all {
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        /* Animation Examples */
+        .animation-demo {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .animation-box {
+            width: 100px;
+            height: 100px;
+            background: #3498db;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin: 1rem;
+        }
+        
+        /* Keyframe Animations */
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-30px);
+            }
+            60% {
+                transform: translateY(-15px);
+            }
+        }
+        
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes slideIn {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes colorChange {
+            0% { background-color: #e74c3c; }
+            25% { background-color: #f39c12; }
+            50% { background-color: #27ae60; }
+            75% { background-color: #3498db; }
+            100% { background-color: #9b59b6; }
+        }
+        
+        /* Animation Classes */
+        .bounce {
+            animation: bounce 2s infinite;
+        }
+        
+        .spin {
+            animation: spin 2s linear infinite;
+        }
+        
+        .pulse {
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+        
+        .slide-in {
+            animation: slideIn 1s ease-out;
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .color-change {
+            animation: colorChange 3s ease-in-out infinite;
+        }
+        
+        /* Hover Effects */
+        .hover-effects {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .hover-card {
+            width: 200px;
+            height: 150px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hover-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .hover-card:hover::before {
+            left: 100%;
+        }
+        
+        .hover-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        /* Loading Animations */
+        .loading-demo {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        .dots {
+            display: flex;
+            gap: 4px;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            background: #3498db;
+            border-radius: 50%;
+            animation: pulse 1.4s ease-in-out infinite both;
+        }
+        
+        .dot:nth-child(1) { animation-delay: -0.32s; }
+        .dot:nth-child(2) { animation-delay: -0.16s; }
+        .dot:nth-child(3) { animation-delay: 0s; }
+        
+        /* Button Animations */
+        .button-demo {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #3498db;
+        }
+        
+        .btn-success {
+            background: #27ae60;
+        }
+        
+        .btn-warning {
+            background: #f39c12;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn:active {
+            transform: translateY(0);
+        }
+        
+        /* Ripple Effect */
+        .btn-ripple {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-ripple::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .btn-ripple:active::after {
+            width: 300px;
+            height: 300px;
+        }
+        
+        /* Code Examples */
+        .code-example {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-size: 0.9rem;
+        }
+        
+        /* Performance Tips */
+        .performance-tips {
+            background: #f8f9fa;
+            border-left: 4px solid #28a745;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .performance-tips h3 {
+            color: #28a745;
+            margin-bottom: 1rem;
+        }
+        
+        .performance-tips ul {
+            margin-left: 1.5rem;
+        }
+        
+        .performance-tips li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Animations & Transitions</h1>
+        
+        <div class="section">
+            <h2>1. CSS Transitions</h2>
+            <p>Transitions provide smooth changes between CSS property values over a specified duration.</p>
+            
+            <div class="transition-demo">
+                <div class="transition-box transition-color">Color</div>
+                <div class="transition-box transition-transform">Transform</div>
+                <div class="transition-box transition-all">All Properties</div>
+            </div>
+            
+            <div class="code-example">
+/* Basic transition syntax */
+.element {
+    transition: property duration timing-function delay;
+}
+
+/* Examples */
+.transition-color {
+    transition: background-color 0.5s ease;
+}
+
+.transition-all {
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>2. CSS Animations</h2>
+            <p>Animations allow you to create complex sequences of property changes using keyframes.</p>
+            
+            <div class="animation-demo">
+                <div class="animation-box bounce">Bounce</div>
+                <div class="animation-box spin">Spin</div>
+                <div class="animation-box pulse">Pulse</div>
+                <div class="animation-box color-change">Colors</div>
+            </div>
+            
+            <div class="code-example">
+/* Keyframe animation */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Apply animation */
+.bounce {
+    animation: bounce 2s infinite;
+}
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>3. Hover Effects</h2>
+            <p>Interactive hover effects that respond to user interaction.</p>
+            
+            <div class="hover-effects">
+                <div class="hover-card">Hover Me</div>
+                <div class="hover-card">Shine Effect</div>
+                <div class="hover-card">Lift & Scale</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>4. Loading Animations</h2>
+            <p>Common loading indicators and spinners.</p>
+            
+            <div class="loading-demo">
+                <div class="spinner"></div>
+                <div class="dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>5. Button Animations</h2>
+            <p>Interactive button effects and feedback.</p>
+            
+            <div class="button-demo">
+                <button class="btn btn-primary">Hover Effect</button>
+                <button class="btn btn-success btn-ripple">Ripple Effect</button>
+                <button class="btn btn-warning">Press Me</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>6. Animation Properties</h2>
+            <p>Key properties for controlling animations:</p>
+            
+            <div class="code-example">
+/* Animation Properties */
+.element {
+    animation-name: slideIn;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+    animation-delay: 0.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-fill-mode: both;
+    animation-play-state: running;
+}
+
+/* Shorthand */
+.element {
+    animation: slideIn 1s ease-out 0.5s infinite alternate both;
+}
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>7. Timing Functions</h2>
+            <p>Control the speed curve of animations:</p>
+            
+            <div class="code-example">
+/* Built-in timing functions */
+linear        /* Constant speed */
+ease          /* Slow start, fast middle, slow end (default) */
+ease-in       /* Slow start */
+ease-out      /* Slow end */
+ease-in-out   /* Slow start and end */
+
+/* Custom cubic-bezier */
+cubic-bezier(0.68, -0.55, 0.265, 1.55)  /* Bounce effect */
+cubic-bezier(0.25, 0.46, 0.45, 0.94)    /* Smooth ease */
+            </div>
+        </div>
+        
+        <div class="performance-tips">
+            <h3>Performance Tips</h3>
+            <ul>
+                <li><strong>Use transform and opacity:</strong> These properties are GPU-accelerated</li>
+                <li><strong>Avoid animating layout properties:</strong> width, height, margin, padding</li>
+                <li><strong>Use will-change:</strong> Hint to browser about upcoming changes</li>
+                <li><strong>Limit simultaneous animations:</strong> Too many can cause jank</li>
+                <li><strong>Test on mobile devices:</strong> Performance varies significantly</li>
+                <li><strong>Use transform3d:</strong> Forces hardware acceleration</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>8. Accessibility Considerations</h2>
+            <p>Always consider users with motion sensitivity:</p>
+            
+            <div class="code-example">
+/* Respect user preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Provide alternative feedback */
+.element:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3: Bootstrap Utilities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .exercise-section {
+            background-color: #f8f9fa;
+            border: 2px solid #dee2e6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .demo-area {
+            background-color: #e9ecef;
+            border: 1px dashed #6c757d;
+            padding: 15px;
+            margin: 10px 0;
+            min-height: 100px;
+        }
+        .utility-demo {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">Exercise 3: Bootstrap Utilities</h1>
+        
+        <div class="alert alert-info">
+            <h4>Instructions</h4>
+            <p>Complete the following exercises by adding the appropriate Bootstrap utility classes. Focus on using utilities for quick styling without writing custom CSS.</p>
+        </div>
+
+        <!-- Exercise 3.1: Spacing Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.1: Spacing Utilities</h3>
+            <p><strong>Task:</strong> Use spacing utilities to create proper spacing between elements.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Add large margin top to the first element</li>
+                <li>Add medium padding to all elements</li>
+                <li>Add small margin bottom between elements</li>
+                <li>Use horizontal margin to center the last element</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add spacing utilities to these elements -->
+                <div class="utility-demo mt-5 p-3 mb-2">Element 1 - Add large margin top and medium padding</div>
+                <div class="utility-demo p-3 mb-2">Element 2 - Add medium padding and small margin bottom</div>
+                <div class="utility-demo p-3 mb-2">Element 3 - Add medium padding and small margin bottom</div>
+                <div class="utility-demo p-3 mx-auto" style="width: 200px;">Element 4 - Add medium padding and center horizontally</div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.2: Text Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.2: Text Utilities</h3>
+            <p><strong>Task:</strong> Apply text utilities to create a well-formatted text layout.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Center align the main heading</li>
+                <li>Make the subtitle uppercase and bold</li>
+                <li>Right align the author name</li>
+                <li>Make the date text muted</li>
+                <li>Use different font sizes for hierarchy</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add text utilities to these elements -->
+                <h1 class="text-center fs-1">Main Article Title</h1>
+                <h2 class="text-uppercase fw-bold fs-3">Article Subtitle</h2>
+                <p class="fs-5">This is the main content of the article. It should have normal text styling and be easy to read. The content flows naturally and provides good readability for users.</p>
+                <p class="text-end fw-semibold">By John Doe</p>
+                <p class="text-muted">Published on January 15, 2024</p>
+            </div>
+        </div>
+
+        <!-- Exercise 3.3: Color Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.3: Color Utilities</h3>
+            <p><strong>Task:</strong> Use color utilities to create a colorful information panel.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Create a success message with green background and white text</li>
+                <li>Create a warning message with yellow background and dark text</li>
+                <li>Create an info message with blue background and white text</li>
+                <li>Create a danger message with red background and white text</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add color utilities to these elements -->
+                <div class="p-3 mb-2 bg-success text-white rounded">Success: Your operation completed successfully!</div>
+                <div class="p-3 mb-2 bg-warning text-dark rounded">Warning: Please check your input before proceeding.</div>
+                <div class="p-3 mb-2 bg-info text-white rounded">Info: New features are available in the latest update.</div>
+                <div class="p-3 mb-2 bg-danger text-white rounded">Error: Something went wrong. Please try again.</div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.4: Display Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.4: Display Utilities</h3>
+            <p><strong>Task:</strong> Use display utilities to control element visibility and layout.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Hide the first element on small screens, show on medium+</li>
+                <li>Show the second element only on small screens</li>
+                <li>Make the third element display as inline-block</li>
+                <li>Make the fourth element display as flex with centered content</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add display utilities to these elements -->
+                <div class="utility-demo d-none d-md-block">Hidden on small screens, visible on medium+</div>
+                <div class="utility-demo d-block d-md-none">Visible only on small screens</div>
+                <div class="utility-demo d-inline-block">Inline-block element</div>
+                <div class="utility-demo d-flex justify-content-center align-items-center" style="height: 60px;">Flex centered content</div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.5: Flexbox Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.5: Flexbox Utilities</h3>
+            <p><strong>Task:</strong> Use flexbox utilities to create flexible layouts.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Create a flex container with space-between justification</li>
+                <li>Create a flex container with center alignment</li>
+                <li>Create a flex container with column direction</li>
+                <li>Use flex-fill to make elements take equal space</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add flexbox utilities to these containers -->
+                <div class="d-flex justify-content-between mb-3 p-2 bg-light">
+                    <div class="utility-demo">Item 1</div>
+                    <div class="utility-demo">Item 2</div>
+                    <div class="utility-demo">Item 3</div>
+                </div>
+                
+                <div class="d-flex justify-content-center align-items-center mb-3 p-2 bg-light" style="height: 80px;">
+                    <div class="utility-demo">Centered Item</div>
+                </div>
+                
+                <div class="d-flex flex-column mb-3 p-2 bg-light">
+                    <div class="utility-demo mb-1">Column Item 1</div>
+                    <div class="utility-demo mb-1">Column Item 2</div>
+                    <div class="utility-demo">Column Item 3</div>
+                </div>
+                
+                <div class="d-flex p-2 bg-light">
+                    <div class="utility-demo flex-fill me-1">Flex Fill 1</div>
+                    <div class="utility-demo flex-fill me-1">Flex Fill 2</div>
+                    <div class="utility-demo flex-fill">Flex Fill 3</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.6: Sizing Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.6: Sizing Utilities</h3>
+            <p><strong>Task:</strong> Use sizing utilities to control element dimensions.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Create elements with different width percentages</li>
+                <li>Create elements with different heights</li>
+                <li>Use auto sizing for flexible elements</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add sizing utilities to these elements -->
+                <div class="utility-demo w-25 mb-2">Width 25%</div>
+                <div class="utility-demo w-50 mb-2">Width 50%</div>
+                <div class="utility-demo w-75 mb-2">Width 75%</div>
+                <div class="utility-demo w-100 mb-3">Width 100%</div>
+                
+                <div class="d-flex" style="height: 120px;">
+                    <div class="utility-demo h-25 me-1">Height 25%</div>
+                    <div class="utility-demo h-50 me-1">Height 50%</div>
+                    <div class="utility-demo h-75 me-1">Height 75%</div>
+                    <div class="utility-demo h-100">Height 100%</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.7: Border and Shadow Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.7: Border and Shadow Utilities</h3>
+            <p><strong>Task:</strong> Use border and shadow utilities to enhance visual appearance.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Create elements with different border styles</li>
+                <li>Add rounded corners to elements</li>
+                <li>Apply different shadow effects</li>
+                <li>Use border colors</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add border and shadow utilities to these elements -->
+                <div class="utility-demo border p-3 mb-2">Basic border</div>
+                <div class="utility-demo border border-primary p-3 mb-2">Primary colored border</div>
+                <div class="utility-demo border border-success rounded p-3 mb-2">Success border with rounded corners</div>
+                <div class="utility-demo border border-danger rounded-circle p-3 mb-2 d-inline-block" style="width: 80px; height: 80px; line-height: 50px;">Circular border</div>
+                <div class="utility-demo border border-warning rounded-pill p-3 mb-2 d-inline-block">Pill-shaped border</div>
+                <div class="utility-demo border border-info shadow p-3 mb-2">Info border with shadow</div>
+                <div class="utility-demo border border-dark shadow-lg p-3">Dark border with large shadow</div>
+            </div>
+        </div>
+
+        <!-- Exercise 3.8: Responsive Utilities -->
+        <div class="exercise-section">
+            <h3>Exercise 3.8: Responsive Utilities</h3>
+            <p><strong>Task:</strong> Use responsive utilities to create adaptive layouts.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Create text that changes alignment based on screen size</li>
+                <li>Create elements that show/hide at different breakpoints</li>
+                <li>Use responsive spacing</li>
+                <li>Create responsive flexbox layouts</li>
+            </ul>
+            
+            <div class="demo-area">
+                <!-- TODO: Add responsive utilities to these elements -->
+                <p class="text-center text-md-start text-lg-center mb-3">Responsive text alignment</p>
+                
+                <div class="d-block d-md-none mb-2">
+                    <div class="utility-demo">Visible only on small screens</div>
+                </div>
+                
+                <div class="d-none d-md-block mb-2">
+                    <div class="utility-demo">Visible only on medium+ screens</div>
+                </div>
+                
+                <div class="utility-demo p-2 p-md-4 p-lg-5 mb-2">Responsive padding</div>
+                
+                <div class="d-flex flex-column flex-md-row justify-content-md-between">
+                    <div class="utility-demo mb-2 mb-md-0 me-md-2">Responsive flex item 1</div>
+                    <div class="utility-demo">Responsive flex item 2</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testing Instructions -->
+        <div class="alert alert-warning">
+            <h4>Testing Your Utilities</h4>
+            <p>To test your utility implementations:</p>
+            <ol>
+                <li>Resize your browser window to test responsive utilities</li>
+                <li>Check that spacing is consistent and appropriate</li>
+                <li>Verify that colors provide good contrast and readability</li>
+                <li>Test that flexbox layouts work as expected</li>
+                <li>Ensure borders and shadows enhance the design</li>
+                <li>Check that sizing utilities create the desired layout</li>
+            </ol>
+        </div>
+
+        <!-- Solution Check -->
+        <div class="alert alert-success">
+            <h4>Solution Check</h4>
+            <p>Your utility implementations should:</p>
+            <ul>
+                <li>Use appropriate Bootstrap utility classes</li>
+                <li>Create consistent spacing and alignment</li>
+                <li>Provide good visual hierarchy</li>
+                <li>Work responsively across different screen sizes</li>
+                <li>Enhance readability and user experience</li>
+                <li>Avoid custom CSS where utilities can be used</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

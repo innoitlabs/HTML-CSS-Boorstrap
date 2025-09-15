@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4: Responsive Design</title>
+    <style>
+        /* 
+        EXERCISE 4: RESPONSIVE DESIGN
+        
+        Instructions:
+        1. Complete the CSS rules below to create a responsive layout
+        2. Use mobile-first approach
+        3. Add media queries for different screen sizes
+        4. Test your changes by resizing the browser window
+        
+        Remember: Mobile-first means start with mobile styles, then enhance for larger screens
+        */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* 
+        TASK 1: Style the main container (mobile-first)
+        - Set width to 100%
+        - Add 15px padding
+        - Set maximum width to 1200px
+        - Center it horizontally
+        */
+        .container {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 2: Style the header (mobile-first)
+        - Set background color to #2c3e50
+        - Set text color to white
+        - Add 20px padding
+        - Center align text
+        - Add 20px bottom margin
+        */
+        .header {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 3: Style the navigation (mobile-first)
+        - Set background color to #34495e
+        - Add 15px padding
+        - Center align text
+        */
+        .nav {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 4: Style navigation links (mobile-first)
+        - Display as block
+        - Set text color to white
+        - Remove text decoration
+        - Add 10px padding
+        - Add 1px solid border bottom with color #2c3e50
+        - Add hover effect with background color #2c3e50
+        */
+        .nav a {
+            /* Your code here */
+        }
+        
+        .nav a:hover {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 5: Style the main content (mobile-first)
+        - Add 20px padding
+        - Set background color to white
+        - Add 20px margin on top and bottom
+        - Add 10px border radius
+        */
+        .main-content {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 6: Style the grid container (mobile-first)
+        - Use flexbox display
+        - Allow items to wrap
+        - Add 15px gap
+        */
+        .grid {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 7: Style grid items (mobile-first)
+        - Set flex basis to 100% (full width on mobile)
+        - Set background color to #f8f9fa
+        - Add 20px padding
+        - Add 1px solid border with color #dee2e6
+        - Add 10px border radius
+        - Add 15px bottom margin
+        */
+        .grid-item {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 8: Style the sidebar (mobile-first)
+        - Add 20px padding
+        - Set background color to #e9ecef
+        - Add 20px margin on top
+        - Add 10px border radius
+        */
+        .sidebar {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 9: Style the footer (mobile-first)
+        - Set background color to #2c3e50
+        - Set text color to white
+        - Add 20px padding
+        - Center align text
+        - Add 20px top margin
+        */
+        .footer {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 10: Tablet styles (768px and up)
+        - Increase container padding to 30px
+        - Change navigation to horizontal layout
+        - Make grid items take 50% width (2 columns)
+        - Increase header padding to 30px
+        */
+        @media (min-width: 768px) {
+            .container {
+                /* Your code here */
+            }
+            
+            .nav {
+                /* Your code here */
+            }
+            
+            .nav a {
+                /* Your code here */
+            }
+            
+            .grid-item {
+                /* Your code here */
+            }
+            
+            .header {
+                /* Your code here */
+            }
+        }
+        
+        /* 
+        TASK 11: Desktop styles (1024px and up)
+        - Create a two-column layout for main content and sidebar
+        - Make grid items take 33.33% width (3 columns)
+        - Increase container padding to 40px
+        - Add flexbox to main content area
+        */
+        @media (min-width: 1024px) {
+            .container {
+                /* Your code here */
+            }
+            
+            .content-wrapper {
+                /* Your code here */
+            }
+            
+            .main-content {
+                /* Your code here */
+            }
+            
+            .sidebar {
+                /* Your code here */
+            }
+            
+            .grid-item {
+                /* Your code here */
+            }
+        }
+        
+        /* 
+        TASK 12: Large desktop styles (1200px and up)
+        - Increase container padding to 50px
+        - Add more spacing between elements
+        */
+        @media (min-width: 1200px) {
+            .container {
+                /* Your code here */
+            }
+        }
+        
+        /* 
+        TASK 13: Print styles
+        - Hide navigation and sidebar
+        - Remove background colors
+        - Optimize for printing
+        */
+        @media print {
+            .nav, .sidebar {
+                /* Your code here */
+            }
+            
+            body {
+                /* Your code here */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Responsive Design Exercise</h1>
+            <p>Resize your browser window to see the responsive layout in action!</p>
+        </header>
+        
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <div class="content-wrapper">
+            <main class="main-content">
+                <h2>Main Content</h2>
+                <p>This is the main content area. It should adapt to different screen sizes using responsive design principles.</p>
+                
+                <div class="grid">
+                    <div class="grid-item">
+                        <h3>Grid Item 1</h3>
+                        <p>This item should take full width on mobile, half width on tablet, and one-third width on desktop.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 2</h3>
+                        <p>Notice how the layout changes as you resize the browser window.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 3</h3>
+                        <p>Mobile-first approach means we start with mobile styles and enhance for larger screens.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 4</h3>
+                        <p>Flexbox makes it easy to create responsive layouts without complex calculations.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 5</h3>
+                        <p>Media queries allow us to apply different styles based on screen size.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 6</h3>
+                        <p>This creates a professional, adaptive layout that works on all devices.</p>
+                    </div>
+                </div>
+            </main>
+            
+            <aside class="sidebar">
+                <h3>Sidebar</h3>
+                <p>This sidebar should be hidden on mobile and tablet, and appear on desktop screens.</p>
+                <ul>
+                    <li>Related Article 1</li>
+                    <li>Related Article 2</li>
+                    <li>Related Article 3</li>
+                </ul>
+            </aside>
+        </div>
+        
+        <footer class="footer">
+            <p>&copy; 2024 Responsive Design Exercise. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <!-- 
+    EXPECTED RESULT:
+    When you complete all the CSS rules correctly, you should see:
+    
+    MOBILE (default):
+    - Single column layout
+    - Stacked navigation links
+    - Full-width grid items
+    - Hidden sidebar
+    
+    TABLET (768px+):
+    - Two-column grid
+    - Horizontal navigation
+    - Increased padding
+    
+    DESKTOP (1024px+):
+    - Three-column grid
+    - Two-column main layout (content + sidebar)
+    - Sidebar visible
+    
+    LARGE DESKTOP (1200px+):
+    - Maximum container width
+    - Increased spacing
+    
+    PRINT:
+    - Clean layout without navigation and sidebar
+    - Optimized for printing
+    -->
+</body>
+</html>

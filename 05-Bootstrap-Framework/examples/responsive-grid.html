@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Responsive Grid Example</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .grid-demo {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid #0056b3;
+            margin-bottom: 20px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .grid-demo h4 {
+            margin: 0;
+        }
+        .breakpoint-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">Bootstrap Responsive Grid System</h1>
+        
+        <!-- Breakpoint Information -->
+        <div class="breakpoint-info">
+            <h3>Bootstrap Breakpoints</h3>
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <ul>
+                        <li><strong>xs:</strong> &lt;576px (Extra small devices)</li>
+                        <li><strong>sm:</strong> ≥576px (Small devices)</li>
+                        <li><strong>md:</strong> ≥768px (Medium devices)</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6">
+                    <ul>
+                        <li><strong>lg:</strong> ≥992px (Large devices)</li>
+                        <li><strong>xl:</strong> ≥1200px (Extra large devices)</li>
+                        <li><strong>xxl:</strong> ≥1400px (Extra extra large devices)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Example 1: Basic Responsive Columns -->
+        <section class="mb-5">
+            <h2>Example 1: Basic Responsive Columns</h2>
+            <p>These columns stack on mobile (xs), show 2 per row on small screens (sm), and 3 per row on medium+ screens (md+).</p>
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="grid-demo">
+                        <h4>Column 1</h4>
+                        <small>col-12 col-sm-6 col-md-4</small>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="grid-demo">
+                        <h4>Column 2</h4>
+                        <small>col-12 col-sm-6 col-md-4</small>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="grid-demo">
+                        <h4>Column 3</h4>
+                        <small>col-12 col-sm-6 col-md-4</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 2: Different Breakpoint Behaviors -->
+        <section class="mb-5">
+            <h2>Example 2: Different Breakpoint Behaviors</h2>
+            <p>Each column has different responsive behavior:</p>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="grid-demo" style="background-color: #28a745;">
+                        <h4>Column A</h4>
+                        <small>col-12 col-md-6 col-lg-4</small>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-8">
+                    <div class="grid-demo" style="background-color: #dc3545;">
+                        <h4>Column B</h4>
+                        <small>col-12 col-md-6 col-lg-8</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 3: Complex Responsive Layout -->
+        <section class="mb-5">
+            <h2>Example 3: Complex Responsive Layout</h2>
+            <p>This layout changes significantly across breakpoints:</p>
+            <div class="row">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="grid-demo" style="background-color: #ffc107; color: #212529;">
+                        <h4>Sidebar</h4>
+                        <small>col-12 col-sm-6 col-lg-3</small>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <div class="grid-demo" style="background-color: #17a2b8;">
+                        <h4>Main Content</h4>
+                        <small>col-12 col-sm-6 col-lg-6</small>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-lg-3">
+                    <div class="grid-demo" style="background-color: #6f42c1;">
+                        <h4>Widget</h4>
+                        <small>col-12 col-sm-12 col-lg-3</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 4: Offset Columns -->
+        <section class="mb-5">
+            <h2>Example 4: Offset Columns</h2>
+            <p>Using offset classes to create spacing:</p>
+            <div class="row">
+                <div class="col-12 col-md-6 offset-md-3">
+                    <div class="grid-demo" style="background-color: #fd7e14;">
+                        <h4>Centered Column</h4>
+                        <small>col-12 col-md-6 offset-md-3</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 5: Auto-width Columns -->
+        <section class="mb-5">
+            <h2>Example 5: Auto-width Columns</h2>
+            <p>Columns that automatically size based on content:</p>
+            <div class="row">
+                <div class="col">
+                    <div class="grid-demo" style="background-color: #20c997;">
+                        <h4>Auto</h4>
+                        <small>col</small>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="grid-demo" style="background-color: #e83e8c;">
+                        <h4>Fixed 6</h4>
+                        <small>col-6</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="grid-demo" style="background-color: #6c757d;">
+                        <h4>Auto</h4>
+                        <small>col</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 6: Nested Grid -->
+        <section class="mb-5">
+            <h2>Example 6: Nested Grid</h2>
+            <p>Grid within a grid:</p>
+            <div class="row">
+                <div class="col-12 col-md-8">
+                    <div class="grid-demo" style="background-color: #343a40;">
+                        <h4>Parent Column</h4>
+                        <small>col-12 col-md-8</small>
+                        <div class="row mt-3">
+                            <div class="col-6">
+                                <div class="grid-demo" style="background-color: #495057; padding: 10px;">
+                                    <h5>Nested 1</h5>
+                                    <small>col-6</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="grid-demo" style="background-color: #495057; padding: 10px;">
+                                    <h5>Nested 2</h5>
+                                    <small>col-6</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="grid-demo" style="background-color: #6c757d;">
+                        <h4>Sidebar</h4>
+                        <small>col-12 col-md-4</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 7: Alignment -->
+        <section class="mb-5">
+            <h2>Example 7: Column Alignment</h2>
+            <p>Vertical and horizontal alignment examples:</p>
+            
+            <h4>Vertical Alignment</h4>
+            <div class="row align-items-start mb-3" style="min-height: 150px;">
+                <div class="col-4">
+                    <div class="grid-demo" style="background-color: #007bff; height: 80px;">
+                        <h5>Start</h5>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="grid-demo" style="background-color: #28a745; height: 120px;">
+                        <h5>Center</h5>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="grid-demo" style="background-color: #dc3545; height: 100px;">
+                        <h5>End</h5>
+                    </div>
+                </div>
+            </div>
+
+            <h4>Horizontal Alignment</h4>
+            <div class="row justify-content-center mb-3">
+                <div class="col-4">
+                    <div class="grid-demo" style="background-color: #ffc107; color: #212529;">
+                        <h5>Center</h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Responsive Test Instructions -->
+        <section class="mb-5">
+            <div class="alert alert-info">
+                <h4>Testing Responsiveness</h4>
+                <p>To see how these layouts respond to different screen sizes:</p>
+                <ul>
+                    <li>Resize your browser window</li>
+                    <li>Use browser developer tools to simulate different devices</li>
+                    <li>Test on actual mobile devices</li>
+                </ul>
+                <p><strong>Breakpoint Test:</strong> Try resizing to see when columns stack vs. when they display side by side.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

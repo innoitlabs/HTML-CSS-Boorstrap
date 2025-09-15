@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1: CSS Selectors</title>
+    <style>
+        /* 
+        EXERCISE 1: CSS SELECTORS
+        
+        Instructions:
+        1. Complete the CSS rules below to match the requirements
+        2. Test your changes by opening this file in a browser
+        3. Each section has specific requirements listed in comments
+        
+        HINT: Look at the HTML structure to understand which selectors to use
+        */
+        
+        /* 
+        TASK 1: Style all h1 elements
+        - Make the text color red
+        - Center align the text
+        - Add a bottom border that is 2px solid and black
+        */
+        h1 {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 2: Style elements with class "highlight"
+        - Make the background color yellow
+        - Add 10px padding
+        - Make the text bold
+        */
+        .highlight {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 3: Style the element with id "main-content"
+        - Set maximum width to 800px
+        - Center it horizontally using margin
+        - Add 20px padding
+        - Set background color to light gray (#f5f5f5)
+        */
+        #main-content {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 4: Style paragraphs inside the main-content div
+        - Set line height to 1.6
+        - Add 15px margin bottom
+        - Set text color to dark gray (#333)
+        */
+        #main-content p {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 5: Style direct children h2 elements of main-content
+        - Set text color to blue (#0066cc)
+        - Add 5px padding bottom
+        - Add a bottom border that is 1px solid and blue
+        */
+        #main-content > h2 {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 6: Style links with target="_blank"
+        - Set text color to green (#009900)
+        - Remove text decoration
+        - Add a hover effect that underlines the text
+        */
+        a[target="_blank"] {
+            /* Your code here */
+        }
+        
+        a[target="_blank"]:hover {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 7: Style the first paragraph in each section
+        - Make the text italic
+        - Add a left border that is 3px solid and orange
+        - Add 10px left padding
+        */
+        .section p:first-child {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 8: Style list items in the navigation
+        - Remove the default list style
+        - Display them inline
+        - Add 20px right margin
+        */
+        .nav li {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 9: Style the last paragraph in the main content
+        - Make the text bold
+        - Set text color to purple (#6600cc)
+        - Center align the text
+        */
+        #main-content p:last-child {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 10: Style elements with both "card" and "featured" classes
+        - Set background color to light blue (#e6f3ff)
+        - Add 15px padding
+        - Add a border that is 2px solid and blue
+        - Add border radius of 8px
+        */
+        .card.featured {
+            /* Your code here */
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div id="main-content">
+        <h1>CSS Selectors Exercise</h1>
+        
+        <div class="section">
+            <h2>Section 1: Basic Selectors</h2>
+            <p>This is the first paragraph in this section. It should be styled with italic text and an orange left border.</p>
+            <p>This is a regular paragraph with <span class="highlight">highlighted text</span> that should be yellow with bold text.</p>
+            <p>Here's a <a href="https://example.com" target="_blank">link that opens in a new tab</a> and should be green.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Section 2: Advanced Selectors</h2>
+            <p>This is another first paragraph that should have the same styling as the first paragraph above.</p>
+            <p>This paragraph contains more content to demonstrate different selector types.</p>
+        </div>
+        
+        <div class="card">
+            <h3>Regular Card</h3>
+            <p>This is a regular card without any special styling.</p>
+        </div>
+        
+        <div class="card featured">
+            <h3>Featured Card</h3>
+            <p>This card has both "card" and "featured" classes and should have special styling.</p>
+        </div>
+        
+        <p>This is the last paragraph in the main content and should be bold, purple, and centered.</p>
+    </div>
+    
+    <!-- 
+    EXPECTED RESULT:
+    When you complete all the CSS rules correctly, you should see:
+    - Red, centered h1 with black bottom border
+    - Yellow highlighted text with bold font
+    - Centered main content with light gray background
+    - Blue h2 elements with bottom borders
+    - Green links that underline on hover
+    - Italic first paragraphs with orange left borders
+    - Inline navigation items
+    - Bold, purple, centered last paragraph
+    - Light blue featured card with blue border
+    -->
+</body>
+</html>

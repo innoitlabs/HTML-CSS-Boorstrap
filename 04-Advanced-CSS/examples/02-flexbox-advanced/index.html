@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Flexbox Examples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Advanced Flexbox Examples</h1>
+        
+        <!-- Example 1: Navigation Bar -->
+        <section class="example">
+            <h2>1. Navigation Bar</h2>
+            <nav class="navbar">
+                <div class="logo">Logo</div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn btn-primary">Sign In</button>
+                    <button class="btn btn-secondary">Sign Up</button>
+                </div>
+            </nav>
+        </section>
+
+        <!-- Example 2: Card Layout -->
+        <section class="example">
+            <h2>2. Equal Height Cards</h2>
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Card 1</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>This is a card with some content. The content can vary in length, but all cards will maintain equal height.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Read More</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Card 2</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>This card has much more content to demonstrate how flexbox handles different content lengths while maintaining equal heights.</p>
+                        <p>Additional paragraph to show the flexibility of the layout.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Read More</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Card 3</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Short content.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 3: Media Object -->
+        <section class="example">
+            <h2>3. Media Object Pattern</h2>
+            <div class="media-list">
+                <div class="media">
+                    <div class="media-figure">
+                        <div class="avatar">A</div>
+                    </div>
+                    <div class="media-body">
+                        <h4>John Doe</h4>
+                        <p>This is a media object pattern commonly used for comments, user profiles, and similar content where you have an image or icon alongside text content.</p>
+                    </div>
+                </div>
+                <div class="media">
+                    <div class="media-figure">
+                        <div class="avatar">B</div>
+                    </div>
+                    <div class="media-body">
+                        <h4>Jane Smith</h4>
+                        <p>Another example of the media object pattern with different content length.</p>
+                    </div>
+                </div>
+                <div class="media">
+                    <div class="media-figure">
+                        <div class="avatar">C</div>
+                    </div>
+                    <div class="media-body">
+                        <h4>Bob Johnson</h4>
+                        <p>This media object has even more content to show how the layout adapts to different text lengths while keeping the avatar aligned to the top.</p>
+                        <p>Additional content to demonstrate the flexibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 4: Form Layout -->
+        <section class="example">
+            <h2>4. Form Layout</h2>
+            <form class="form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Example 5: Button Groups -->
+        <section class="example">
+            <h2>5. Button Groups</h2>
+            <div class="button-groups">
+                <div class="button-group">
+                    <button class="btn btn-group">Left</button>
+                    <button class="btn btn-group">Center</button>
+                    <button class="btn btn-group">Right</button>
+                </div>
+                <div class="button-group">
+                    <button class="btn btn-group">Option 1</button>
+                    <button class="btn btn-group">Option 2</button>
+                    <button class="btn btn-group">Option 3</button>
+                    <button class="btn btn-group">Option 4</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 6: Centering Examples -->
+        <section class="example">
+            <h2>6. Centering Techniques</h2>
+            <div class="centering-examples">
+                <div class="center-container">
+                    <div class="centered-box">
+                        <h4>Perfectly Centered</h4>
+                        <p>This content is perfectly centered both horizontally and vertically using flexbox.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 7: Sticky Footer -->
+        <section class="example">
+            <h2>7. Sticky Footer Layout</h2>
+            <div class="page-layout">
+                <header class="page-header">
+                    <h3>Page Header</h3>
+                </header>
+                <main class="page-content">
+                    <p>This is the main content area. The footer will stick to the bottom of the viewport if there's not enough content to fill the screen.</p>
+                    <p>If there's more content, the footer will be pushed down naturally.</p>
+                </main>
+                <footer class="page-footer">
+                    <p>&copy; 2024 Your Company. All rights reserved.</p>
+                </footer>
+            </div>
+        </section>
+
+        <!-- Example 8: Responsive Flexbox -->
+        <section class="example">
+            <h2>8. Responsive Flexbox</h2>
+            <div class="responsive-flex">
+                <div class="flex-item">
+                    <h4>Item 1</h4>
+                    <p>This item will adapt to different screen sizes.</p>
+                </div>
+                <div class="flex-item">
+                    <h4>Item 2</h4>
+                    <p>On mobile, items stack vertically.</p>
+                </div>
+                <div class="flex-item">
+                    <h4>Item 3</h4>
+                    <p>On tablet and desktop, items are side by side.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

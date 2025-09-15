@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox Layout - Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+        
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+        }
+        
+        /* Flexbox Examples */
+        .flex-container {
+            border: 2px solid #3498db;
+            background-color: #ecf0f1;
+            margin: 1rem 0;
+            min-height: 200px;
+        }
+        
+        .flex-item {
+            background-color: #e74c3c;
+            color: white;
+            padding: 1rem;
+            margin: 0.5rem;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+        
+        /* Basic Flexbox */
+        .flex-basic {
+            display: flex;
+        }
+        
+        /* Flex Direction */
+        .flex-row { display: flex; flex-direction: row; }
+        .flex-row-reverse { display: flex; flex-direction: row-reverse; }
+        .flex-column { display: flex; flex-direction: column; }
+        .flex-column-reverse { display: flex; flex-direction: column-reverse; }
+        
+        /* Justify Content */
+        .justify-start { display: flex; justify-content: flex-start; }
+        .justify-center { display: flex; justify-content: center; }
+        .justify-end { display: flex; justify-content: flex-end; }
+        .justify-between { display: flex; justify-content: space-between; }
+        .justify-around { display: flex; justify-content: space-around; }
+        .justify-evenly { display: flex; justify-content: space-evenly; }
+        
+        /* Align Items */
+        .align-stretch { display: flex; align-items: stretch; min-height: 150px; }
+        .align-start { display: flex; align-items: flex-start; min-height: 150px; }
+        .align-center { display: flex; align-items: center; min-height: 150px; }
+        .align-end { display: flex; align-items: flex-end; min-height: 150px; }
+        
+        /* Flex Wrap */
+        .flex-wrap { display: flex; flex-wrap: wrap; }
+        .flex-nowrap { display: flex; flex-wrap: nowrap; }
+        
+        /* Flex Grow, Shrink, Basis */
+        .flex-grow-1 { flex-grow: 1; }
+        .flex-grow-2 { flex-grow: 2; }
+        .flex-shrink-0 { flex-shrink: 0; }
+        .flex-basis-200 { flex-basis: 200px; }
+        
+        /* Real-world Examples */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .nav a:hover {
+            background-color: #34495e;
+        }
+        
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .card {
+            flex: 1 1 300px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        
+        .media-object {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .media-object img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .media-content {
+            flex: 1;
+        }
+        
+        .centered-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .code-example {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Flexbox Layout Examples</h1>
+        
+        <!-- Real-world Header Example -->
+        <header class="header">
+            <div class="logo">MyWebsite</div>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        
+        <div class="section">
+            <h2>1. Basic Flexbox</h2>
+            <p>Flexbox makes it easy to create flexible layouts. By default, items are arranged in a row.</p>
+            <div class="flex-container flex-basic">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>2. Flex Direction</h2>
+            <p>Control the direction of flex items.</p>
+            
+            <h3>Row (default)</h3>
+            <div class="flex-container flex-row">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            
+            <h3>Row Reverse</h3>
+            <div class="flex-container flex-row-reverse">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            
+            <h3>Column</h3>
+            <div class="flex-container flex-column">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>3. Justify Content</h2>
+            <p>Control how items are distributed along the main axis.</p>
+            
+            <h3>Flex Start</h3>
+            <div class="flex-container justify-start">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            
+            <h3>Center</h3>
+            <div class="flex-container justify-center">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            
+            <h3>Space Between</h3>
+            <div class="flex-container justify-between">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            
+            <h3>Space Around</h3>
+            <div class="flex-container justify-around">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>4. Align Items</h2>
+            <p>Control how items are aligned along the cross axis.</p>
+            
+            <h3>Stretch (default)</h3>
+            <div class="flex-container align-stretch">
+                <div class="flex-item">Short</div>
+                <div class="flex-item">This is a longer item</div>
+                <div class="flex-item">Medium</div>
+            </div>
+            
+            <h3>Center</h3>
+            <div class="flex-container align-center">
+                <div class="flex-item">Short</div>
+                <div class="flex-item">This is a longer item</div>
+                <div class="flex-item">Medium</div>
+            </div>
+            
+            <h3>Flex End</h3>
+            <div class="flex-container align-end">
+                <div class="flex-item">Short</div>
+                <div class="flex-item">This is a longer item</div>
+                <div class="flex-item">Medium</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>5. Flex Wrap</h2>
+            <p>Control whether items wrap to new lines.</p>
+            
+            <h3>No Wrap (default)</h3>
+            <div class="flex-container flex-nowrap">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+                <div class="flex-item">Item 4</div>
+                <div class="flex-item">Item 5</div>
+                <div class="flex-item">Item 6</div>
+            </div>
+            
+            <h3>Wrap</h3>
+            <div class="flex-container flex-wrap">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+                <div class="flex-item">Item 4</div>
+                <div class="flex-item">Item 5</div>
+                <div class="flex-item">Item 6</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>6. Flex Grow, Shrink, and Basis</h2>
+            <p>Control how individual items behave within the flex container.</p>
+            
+            <div class="flex-container">
+                <div class="flex-item flex-grow-1">Grow 1</div>
+                <div class="flex-item flex-grow-2">Grow 2</div>
+                <div class="flex-item flex-shrink-0 flex-basis-200">Fixed 200px</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>7. Real-world Examples</h2>
+            
+            <h3>Card Grid Layout</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Card 1</h3>
+                    <p>This is a flexible card that adapts to different screen sizes using flexbox.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 2</h3>
+                    <p>Each card takes up equal space and wraps to new lines when needed.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 3</h3>
+                    <p>Perfect for responsive design without media queries!</p>
+                </div>
+            </div>
+            
+            <h3>Media Object Pattern</h3>
+            <div class="media-object">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDAiIGN5PSI0MCIgcj0iNDAiIGZpbGw9IiM0Mjk5RkYiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KPHBhdGggZD0iTTEyIDEyQzE0LjIwOTEgMTIgMTYgMTAuMjA5MSAxNiA4QzE2IDUuNzkwODYgMTQuMjA5MSA0IDEyIDRDOS43OTA4NiA0IDggNS43OTA4NiA4IDhDOCAxMC4yMDkxIDkuNzkwODYgMTIgMTIgMTJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTIgMTRDOC42ODYyOSAxNCA2IDE2LjY4NjMgNiAyMEgxOEMxOCAxNi42ODYzIDE1LjMxMzcgMTQgMTIgMTRaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4KPC9zdmc+" alt="Avatar">
+                <div class="media-content">
+                    <h4>John Doe</h4>
+                    <p>This is a common pattern for displaying user information with an avatar and content side by side.</p>
+                </div>
+            </div>
+            
+            <h3>Centered Content</h3>
+            <div class="centered-content">
+                <div>
+                    <h3>Perfect Centering</h3>
+                    <p>Both horizontally and vertically centered using flexbox!</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>8. CSS Code Examples</h2>
+            <div class="code-example">
+/* Basic Flexbox Container */
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive Card Grid */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card {
+    flex: 1 1 300px; /* grow shrink basis */
+}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML tables example with various table structures">
+    <title>HTML Tables</title>
+</head>
+<body>
+    <h1>HTML Tables Examples</h1>
+    
+    <h2>Basic Table</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>25</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Jane Smith</td>
+            <td>30</td>
+            <td>Los Angeles</td>
+        </tr>
+        <tr>
+            <td>Bob Johnson</td>
+            <td>35</td>
+            <td>Chicago</td>
+        </tr>
+    </table>
+    
+    <h2>Advanced Table with Semantic Elements</h2>
+    <table border="1">
+        <caption>Employee Information</caption>
+        <thead>
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Department</th>
+                <th scope="col">Salary</th>
+                <th scope="col">Start Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Alice Brown</td>
+                <td>Engineering</td>
+                <td>$75,000</td>
+                <td>2023-01-15</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Charlie Davis</td>
+                <td>Marketing</td>
+                <td>$65,000</td>
+                <td>2023-02-20</td>
+            </tr>
+            <tr>
+                <td>003</td>
+                <td>Diana Wilson</td>
+                <td>Engineering</td>
+                <td>$80,000</td>
+                <td>2023-03-10</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4"><strong>Total Employees:</strong></td>
+                <td><strong>3</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <h2>Table with Row and Column Spanning</h2>
+    <table border="1">
+        <caption>Course Schedule</caption>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">9:00 AM</th>
+                <td rowspan="2">HTML/CSS</td>
+                <td>JavaScript</td>
+                <td rowspan="2">HTML/CSS</td>
+                <td>JavaScript</td>
+                <td>Project Work</td>
+            </tr>
+            <tr>
+                <th scope="row">10:00 AM</th>
+                <td>Break</td>
+                <td>Break</td>
+                <td>Break</td>
+            </tr>
+            <tr>
+                <th scope="row">11:00 AM</th>
+                <td>React</td>
+                <td>React</td>
+                <td>React</td>
+                <td>React</td>
+                <td>React</td>
+            </tr>
+            <tr>
+                <th scope="row">12:00 PM</th>
+                <td colspan="5" style="text-align: center; background-color: #f0f0f0;">
+                    <strong>Lunch Break</strong>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Responsive Table with Data Attributes</h2>
+    <table border="1">
+        <caption>Product Inventory</caption>
+        <thead>
+            <tr>
+                <th data-label="Product">Product</th>
+                <th data-label="Category">Category</th>
+                <th data-label="Price">Price</th>
+                <th data-label="Stock">Stock</th>
+                <th data-label="Status">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td data-label="Product">Laptop</td>
+                <td data-label="Category">Electronics</td>
+                <td data-label="Price">$999.99</td>
+                <td data-label="Stock">15</td>
+                <td data-label="Status">In Stock</td>
+            </tr>
+            <tr>
+                <td data-label="Product">Mouse</td>
+                <td data-label="Category">Electronics</td>
+                <td data-label="Price">$29.99</td>
+                <td data-label="Stock">0</td>
+                <td data-label="Status">Out of Stock</td>
+            </tr>
+            <tr>
+                <td data-label="Product">Keyboard</td>
+                <td data-label="Category">Electronics</td>
+                <td data-label="Price">$79.99</td>
+                <td data-label="Stock">8</td>
+                <td data-label="Status">Low Stock</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Table with Nested Lists</h2>
+    <table border="1">
+        <caption>Team Responsibilities</caption>
+        <thead>
+            <tr>
+                <th>Team</th>
+                <th>Members</th>
+                <th>Responsibilities</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Frontend</td>
+                <td>
+                    <ul>
+                        <li>Alice</li>
+                        <li>Bob</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>UI Development</li>
+                        <li>User Experience</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Backend</td>
+                <td>
+                    <ul>
+                        <li>Charlie</li>
+                        <li>Diana</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>API Development</li>
+                        <li>Database Design</li>
+                        <li>Server Management</li>
+                    </ul>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

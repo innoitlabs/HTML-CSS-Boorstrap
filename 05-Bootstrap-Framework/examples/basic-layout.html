@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Basic Layout Example</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .demo-section {
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        .header { background-color: #007bff; }
+        .sidebar { background-color: #28a745; }
+        .main-content { background-color: #ffc107; color: #212529; }
+        .footer { background-color: #6c757d; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="demo-section header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1>Bootstrap Basic Layout</h1>
+                    <p>This example demonstrates the basic Bootstrap grid system</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container my-4">
+        <div class="row">
+            <!-- Sidebar -->
+            <aside class="col-12 col-md-3 mb-3">
+                <div class="demo-section sidebar h-100">
+                    <div>
+                        <h3>Sidebar</h3>
+                        <p>This sidebar takes 3 columns on medium screens and above, full width on small screens.</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <section class="col-12 col-md-9">
+                <div class="demo-section main-content h-100">
+                    <div>
+                        <h2>Main Content</h2>
+                        <p>This main content area takes 9 columns on medium screens and above, full width on small screens.</p>
+                        <p>The layout automatically adapts to different screen sizes using Bootstrap's responsive grid system.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Three Column Section -->
+        <div class="row mt-4">
+            <div class="col-12 col-md-4 mb-3">
+                <div class="demo-section" style="background-color: #17a2b8;">
+                    <div>
+                        <h4>Column 1</h4>
+                        <p>Equal width columns on medium screens and above.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3">
+                <div class="demo-section" style="background-color: #dc3545;">
+                    <div>
+                        <h4>Column 2</h4>
+                        <p>Each column takes 4 out of 12 columns.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3">
+                <div class="demo-section" style="background-color: #6f42c1;">
+                    <div>
+                        <h4>Column 3</h4>
+                        <p>Full width on small screens, 4 columns on medium+.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="demo-section footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <p>&copy; 2024 Bootstrap Layout Example. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

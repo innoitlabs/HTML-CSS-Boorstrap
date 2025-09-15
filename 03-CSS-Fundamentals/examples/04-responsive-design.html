@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design - Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Mobile-first approach */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        
+        /* Typography scales with viewport */
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        /* Responsive Grid using Flexbox */
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .grid-item {
+            flex: 1 1 100%;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        
+        /* Responsive Images */
+        .responsive-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        
+        /* Navigation */
+        .nav {
+            background: #2c3e50;
+            padding: 1rem 0;
+            margin-bottom: 2rem;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            background-color: #34495e;
+        }
+        
+        /* Card Layout */
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .card-content {
+            padding: 1.5rem;
+        }
+        
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+            margin-top: 1rem;
+        }
+        
+        .btn:hover {
+            background: #2980b9;
+        }
+        
+        /* Responsive Units Examples */
+        .units-demo {
+            background: #ecf0f1;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .unit-example {
+            margin: 1rem 0;
+            padding: 1rem;
+            background: white;
+            border-radius: 4px;
+        }
+        
+        /* Media Queries */
+        
+        /* Tablet styles */
+        @media (min-width: 768px) {
+            .container {
+                padding: 2rem;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .grid-item {
+                flex: 1 1 calc(50% - 0.5rem);
+            }
+            
+            .nav-menu {
+                margin-top: 0;
+            }
+        }
+        
+        /* Desktop styles */
+        @media (min-width: 1024px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            .grid-item {
+                flex: 1 1 calc(33.333% - 0.67rem);
+            }
+            
+            .nav-container {
+                flex-wrap: nowrap;
+            }
+        }
+        
+        /* Large desktop styles */
+        @media (min-width: 1200px) {
+            .container {
+                padding: 3rem;
+            }
+        }
+        
+        /* Print styles */
+        @media print {
+            .nav {
+                display: none;
+            }
+            
+            .btn {
+                display: none;
+            }
+            
+            body {
+                font-size: 12pt;
+                line-height: 1.4;
+            }
+        }
+        
+        /* High DPI displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .responsive-img {
+                image-rendering: -webkit-optimize-contrast;
+            }
+        }
+        
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1a1a1a;
+                color: #e0e0e0;
+            }
+            
+            .card {
+                background: #2d2d2d;
+                border: 1px solid #444;
+            }
+            
+            .grid-item {
+                background: #2d2d2d;
+                border: 1px solid #444;
+            }
+        }
+        
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Code examples */
+        .code-example {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        
+        /* Responsive text */
+        .responsive-text {
+            font-size: clamp(1rem, 2.5vw, 2rem);
+            line-height: 1.4;
+        }
+        
+        /* Aspect ratio examples */
+        .aspect-ratio-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            background: #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .aspect-ratio-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">ResponsiveSite</div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Responsive Design Examples</h1>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Mobile-First Approach</h2>
+                <p>This page demonstrates responsive design principles using a mobile-first approach. Resize your browser window to see how the layout adapts to different screen sizes.</p>
+                
+                <div class="responsive-text">
+                    This text uses clamp() to scale responsively between 1rem and 2rem based on viewport width.
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Responsive Grid Layout</h2>
+                <p>The grid below adapts to different screen sizes:</p>
+                <ul>
+                    <li><strong>Mobile:</strong> 1 column</li>
+                    <li><strong>Tablet:</strong> 2 columns</li>
+                    <li><strong>Desktop:</strong> 3 columns</li>
+                </ul>
+                
+                <div class="grid">
+                    <div class="grid-item">
+                        <h3>Grid Item 1</h3>
+                        <p>This item will take full width on mobile, half width on tablet, and one-third width on desktop.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 2</h3>
+                        <p>Flexbox makes it easy to create responsive layouts without complex calculations.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grid Item 3</h3>
+                        <p>Notice how the layout automatically adjusts as you resize the browser window.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Responsive Images</h2>
+                <p>Images should scale with their container and maintain their aspect ratio.</p>
+                
+                <div class="aspect-ratio-container">
+                    <div class="aspect-ratio-content">
+                        16:9 Aspect Ratio
+                    </div>
+                </div>
+                
+                <p>This container maintains a 16:9 aspect ratio regardless of screen size.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Responsive Units</h2>
+                <p>Different CSS units behave differently on various screen sizes:</p>
+                
+                <div class="units-demo">
+                    <div class="unit-example">
+                        <strong>rem units:</strong> Scale with root font size (1rem = 16px by default)
+                    </div>
+                    <div class="unit-example">
+                        <strong>em units:</strong> Scale with parent element's font size
+                    </div>
+                    <div class="unit-example">
+                        <strong>vw/vh units:</strong> Viewport width/height (1vw = 1% of viewport width)
+                    </div>
+                    <div class="unit-example">
+                        <strong>% units:</strong> Percentage of parent element's size
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Media Query Examples</h2>
+                <p>Media queries allow us to apply different styles based on device characteristics:</p>
+                
+                <div class="code-example">
+/* Mobile-first approach */
+.container {
+    padding: 1rem;
+}
+
+/* Tablet styles */
+@media (min-width: 768px) {
+    .container {
+        padding: 2rem;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1024px) {
+    .container {
+        padding: 3rem;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 0.01ms !important;
+    }
+}
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Accessibility Features</h2>
+                <p>This page includes several accessibility features:</p>
+                <ul>
+                    <li><strong>Reduced Motion:</strong> Respects user's motion preferences</li>
+                    <li><strong>Dark Mode:</strong> Adapts to system color scheme</li>
+                    <li><strong>High DPI:</strong> Optimized for retina displays</li>
+                    <li><strong>Print Styles:</strong> Clean layout for printing</li>
+                </ul>
+                
+                <a href="#" class="btn">Learn More About Accessibility</a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <h2>Best Practices</h2>
+                <ol>
+                    <li><strong>Mobile-First:</strong> Start with mobile styles and enhance for larger screens</li>
+                    <li><strong>Flexible Units:</strong> Use rem, em, %, vw, vh instead of fixed pixels</li>
+                    <li><strong>Flexible Images:</strong> Use max-width: 100% and height: auto</li>
+                    <li><strong>Touch-Friendly:</strong> Ensure buttons and links are at least 44px</li>
+                    <li><strong>Performance:</strong> Optimize images and use appropriate formats</li>
+                    <li><strong>Testing:</strong> Test on real devices, not just browser dev tools</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

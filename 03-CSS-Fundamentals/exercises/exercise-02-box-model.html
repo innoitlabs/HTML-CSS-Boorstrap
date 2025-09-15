@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2: CSS Box Model</title>
+    <style>
+        /* 
+        EXERCISE 2: CSS BOX MODEL
+        
+        Instructions:
+        1. Complete the CSS rules below to match the requirements
+        2. Each task focuses on different aspects of the box model
+        3. Test your changes by opening this file in a browser
+        
+        Remember: Box Model = Content + Padding + Border + Margin
+        */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        
+        /* 
+        TASK 1: Style the main container
+        - Set maximum width to 1000px
+        - Center it horizontally
+        - Add 30px padding
+        - Set background color to white
+        - Add a subtle box shadow
+        */
+        .container {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 2: Style the header
+        - Add 20px padding on all sides
+        - Set background color to #2c3e50
+        - Set text color to white
+        - Center align the text
+        - Add 10px bottom margin
+        */
+        .header {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 3: Create a card layout
+        - Set width to 300px
+        - Add 20px padding
+        - Set background color to white
+        - Add 1px solid border with color #ddd
+        - Add 10px border radius
+        - Add 20px bottom margin
+        - Add a subtle box shadow
+        */
+        .card {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 4: Style the card title
+        - Set text color to #2c3e50
+        - Add 10px bottom margin
+        - Set font size to 1.2rem
+        */
+        .card h3 {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 5: Style the card content
+        - Set line height to 1.5
+        - Set text color to #666
+        - Add 15px bottom margin
+        */
+        .card p {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 6: Style the button
+        - Set background color to #3498db
+        - Set text color to white
+        - Remove border
+        - Add 10px padding (top/bottom) and 20px (left/right)
+        - Add 5px border radius
+        - Add cursor pointer
+        - Add hover effect that changes background to #2980b9
+        */
+        .btn {
+            /* Your code here */
+        }
+        
+        .btn:hover {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 7: Create a flexbox container for cards
+        - Use flexbox display
+        - Allow items to wrap
+        - Add 20px gap between items
+        - Justify content to space evenly
+        */
+        .card-container {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 8: Style the spacing demo section
+        - Add 30px padding
+        - Set background color to #ecf0f1
+        - Add 20px margin on top and bottom
+        - Add 10px border radius
+        */
+        .spacing-demo {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 9: Create margin examples
+        - Set width to 200px and height to 100px
+        - Set background color to #e74c3c
+        - Set text color to white
+        - Center align text
+        - Add different margin values as specified in HTML
+        */
+        .margin-example {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 10: Create padding examples
+        - Set width to 200px and height to 100px
+        - Set background color to #27ae60
+        - Set text color to white
+        - Center align text
+        - Add different padding values as specified in HTML
+        */
+        .padding-example {
+            /* Your code here */
+        }
+        
+        /* 
+        TASK 11: Style the border examples
+        - Set width to 200px and height to 100px
+        - Set background color to #f39c12
+        - Set text color to white
+        - Center align text
+        - Add different border styles as specified in HTML
+        */
+        .border-example {
+            /* Your code here */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CSS Box Model Exercise</h1>
+            <p>Practice with margins, padding, borders, and content</p>
+        </div>
+        
+        <div class="card-container">
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>This is a card with proper spacing using the box model. Notice how padding creates space inside the border.</p>
+                <button class="btn">Learn More</button>
+            </div>
+            
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>Each card has consistent spacing and styling. The margin creates space between cards.</p>
+                <button class="btn">Learn More</button>
+            </div>
+            
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>The box model helps create professional-looking layouts with proper spacing.</p>
+                <button class="btn">Learn More</button>
+            </div>
+        </div>
+        
+        <div class="spacing-demo">
+            <h2>Spacing Examples</h2>
+            
+            <h3>Margin Examples</h3>
+            <div class="margin-example" style="margin: 10px;">Small Margin (10px)</div>
+            <div class="margin-example" style="margin: 20px;">Medium Margin (20px)</div>
+            <div class="margin-example" style="margin: 30px 10px;">Asymmetric Margin</div>
+            
+            <h3>Padding Examples</h3>
+            <div class="padding-example" style="padding: 10px;">Small Padding (10px)</div>
+            <div class="padding-example" style="padding: 20px;">Medium Padding (20px)</div>
+            <div class="padding-example" style="padding: 10px 30px;">Asymmetric Padding</div>
+            
+            <h3>Border Examples</h3>
+            <div class="border-example" style="border: 2px solid #333;">Solid Border</div>
+            <div class="border-example" style="border: 2px dashed #333;">Dashed Border</div>
+            <div class="border-example" style="border: 2px dotted #333;">Dotted Border</div>
+        </div>
+    </div>
+    
+    <!-- 
+    EXPECTED RESULT:
+    When you complete all the CSS rules correctly, you should see:
+    - A centered white container with shadow
+    - Dark blue header with white text
+    - Three cards in a flexbox layout with proper spacing
+    - Buttons with hover effects
+    - Spacing examples showing different margin, padding, and border values
+    - Professional, well-spaced layout
+    -->
+</body>
+</html>

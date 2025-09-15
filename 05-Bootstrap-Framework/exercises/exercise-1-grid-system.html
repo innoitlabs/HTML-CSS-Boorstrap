@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1: Bootstrap Grid System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .exercise-section {
+            background-color: #f8f9fa;
+            border: 2px solid #dee2e6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .demo-area {
+            background-color: #e9ecef;
+            border: 1px dashed #6c757d;
+            padding: 15px;
+            margin: 10px 0;
+            min-height: 100px;
+        }
+        .grid-item {
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 3px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">Exercise 1: Bootstrap Grid System</h1>
+        
+        <div class="alert alert-info">
+            <h4>Instructions</h4>
+            <p>Complete the following exercises by adding the appropriate Bootstrap grid classes to create the requested layouts. Each exercise builds on the previous one.</p>
+        </div>
+
+        <!-- Exercise 1.1 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.1: Basic Two-Column Layout</h3>
+            <p><strong>Task:</strong> Create a two-column layout where each column takes equal width (6 columns each).</p>
+            <p><strong>Hint:</strong> Use <code>col-6</code> for each column.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your grid structure here -->
+                <div class="row">
+                    <!-- Add two columns here, each taking 6 columns -->
+                    <div class="col-6">
+                        <div class="grid-item">Column 1</div>
+                    </div>
+                    <div class="col-6">
+                        <div class="grid-item">Column 2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.2 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.2: Three-Column Layout</h3>
+            <p><strong>Task:</strong> Create a three-column layout where each column takes equal width (4 columns each).</p>
+            <p><strong>Hint:</strong> Use <code>col-4</code> for each column.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your grid structure here -->
+                <div class="row">
+                    <!-- Add three columns here, each taking 4 columns -->
+                    <div class="col-4">
+                        <div class="grid-item">Column 1</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="grid-item">Column 2</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="grid-item">Column 3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.3 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.3: Unequal Column Layout</h3>
+            <p><strong>Task:</strong> Create a layout with one column taking 8 columns and another taking 4 columns.</p>
+            <p><strong>Hint:</strong> Use <code>col-8</code> and <code>col-4</code>.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your grid structure here -->
+                <div class="row">
+                    <!-- Add two columns: 8 columns and 4 columns -->
+                    <div class="col-8">
+                        <div class="grid-item">Main Content (8 columns)</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="grid-item">Sidebar (4 columns)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.4 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.4: Responsive Layout</h3>
+            <p><strong>Task:</strong> Create a responsive layout that stacks on mobile (full width) and shows 2 columns on medium screens and above.</p>
+            <p><strong>Hint:</strong> Use <code>col-12 col-md-6</code> for each column.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your responsive grid structure here -->
+                <div class="row">
+                    <!-- Add two responsive columns -->
+                    <div class="col-12 col-md-6">
+                        <div class="grid-item">Responsive Column 1</div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="grid-item">Responsive Column 2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.5 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.5: Complex Responsive Layout</h3>
+            <p><strong>Task:</strong> Create a layout with 3 columns that:
+                <ul>
+                    <li>Stacks on mobile (full width each)</li>
+                    <li>Shows 2 columns on small screens (6 columns each)</li>
+                    <li>Shows 3 columns on medium screens and above (4 columns each)</li>
+                </ul>
+            </p>
+            <p><strong>Hint:</strong> Use <code>col-12 col-sm-6 col-md-4</code> for each column.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your complex responsive grid structure here -->
+                <div class="row">
+                    <!-- Add three responsive columns -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="grid-item">Complex Column 1</div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="grid-item">Complex Column 2</div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="grid-item">Complex Column 3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.6 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.6: Nested Grid</h3>
+            <p><strong>Task:</strong> Create a main column (8 columns) with a nested grid inside it containing 2 equal columns.</p>
+            <p><strong>Hint:</strong> Use <code>col-8</code> for main column, then add a <code>row</code> with two <code>col-6</code> columns inside.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your nested grid structure here -->
+                <div class="row">
+                    <div class="col-8">
+                        <div class="grid-item">Main Column (8 columns)</div>
+                        <div class="row">
+                            <div class="col-6">
+                                <div class="grid-item" style="background-color: #28a745;">Nested Column 1</div>
+                            </div>
+                            <div class="col-6">
+                                <div class="grid-item" style="background-color: #28a745;">Nested Column 2</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="grid-item">Sidebar (4 columns)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.7 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.7: Offset Columns</h3>
+            <p><strong>Task:</strong> Create a centered column (6 columns wide) using offset classes.</p>
+            <p><strong>Hint:</strong> Use <code>col-6 offset-3</code> to center a 6-column element.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your offset grid structure here -->
+                <div class="row">
+                    <!-- Add a centered column using offset -->
+                    <div class="col-6 offset-3">
+                        <div class="grid-item">Centered Column</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise 1.8 -->
+        <div class="exercise-section">
+            <h3>Exercise 1.8: Auto-width Columns</h3>
+            <p><strong>Task:</strong> Create a layout with auto-width columns that adjust based on content.</p>
+            <p><strong>Hint:</strong> Use <code>col</code> for auto-width columns.</p>
+            
+            <div class="demo-area">
+                <!-- TODO: Add your auto-width grid structure here -->
+                <div class="row">
+                    <!-- Add auto-width columns -->
+                    <div class="col">
+                        <div class="grid-item">Auto Column 1</div>
+                    </div>
+                    <div class="col-6">
+                        <div class="grid-item">Fixed Column (6)</div>
+                    </div>
+                    <div class="col">
+                        <div class="grid-item">Auto Column 2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testing Instructions -->
+        <div class="alert alert-warning">
+            <h4>Testing Your Layouts</h4>
+            <p>To test your responsive layouts:</p>
+            <ol>
+                <li>Resize your browser window to see how the layouts respond</li>
+                <li>Use browser developer tools to simulate different device sizes</li>
+                <li>Check that columns stack properly on mobile devices</li>
+                <li>Verify that the grid adds up to 12 columns in each row</li>
+            </ol>
+        </div>
+
+        <!-- Solution Check -->
+        <div class="alert alert-success">
+            <h4>Solution Check</h4>
+            <p>Compare your solutions with the expected behavior:</p>
+            <ul>
+                <li>Exercise 1.1: Two equal columns side by side</li>
+                <li>Exercise 1.2: Three equal columns side by side</li>
+                <li>Exercise 1.3: One wide column (8) and one narrow column (4)</li>
+                <li>Exercise 1.4: Columns stack on mobile, side by side on medium+</li>
+                <li>Exercise 1.5: Complex responsive behavior across breakpoints</li>
+                <li>Exercise 1.6: Nested grid within main column</li>
+                <li>Exercise 1.7: Centered column using offset</li>
+                <li>Exercise 1.8: Auto-width columns with one fixed column</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
